@@ -1,0 +1,139 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Body */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f5f7fa, #7f7f80);
+}
+
+/* Main Calculator Container */
+.main-contaner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    max-width: 400px;
+    padding: 25px;
+    border-radius: 16px;
+    background-color: #ffffff;
+    border: 2px solid rgb(230, 227, 227);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+    animation: fadeIn 0.8s ease;
+}
+
+/* Input Display */
+#input {
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 1.3rem 1.5rem;
+    font-size: 1.6rem;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    text-align: right;
+    outline: none;
+    background: #f9f9f9;
+}
+
+/* Buttons Grid */
+.allbuttons {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+/* Buttons */
+#btn {
+    height: 65px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.4rem;
+    background: linear-gradient(135deg, #111111, #333333);
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.35);
+}
+
+/* Hover Effect */
+#btn:hover {
+    transform: translateY(-4px) scale(1.04);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.45);
+    background: linear-gradient(135deg, #000000, #444444);
+}
+
+/* Press Effect */
+#btn:active {
+    transform: scale(0.95);
+    box-shadow: inset 0 5px 10px rgba(0,0,0,0.6);
+}
+
+/* Optional Operator Buttons */
+#btn.operator {
+    background: linear-gradient(135deg, #ff9800, #ff5722);
+    color: #ffffff;
+}
+
+#btn.operator:hover {
+    background: linear-gradient(135deg, #ff5722, #ff9800);
+}
+
+/* Fade Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Tablet Responsive */
+@media (max-width: 768px) {
+    .main-container {
+        padding: 20px;
+    }
+
+    #input {
+        font-size: 1.4rem;
+        padding: 1.1rem;
+    }
+
+    #btn {
+        height: 58px;
+        font-size: 1.2rem;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .main-container {
+        padding: 15px;
+        border-radius: 14px;
+    }
+
+    #input {
+        font-size: 1.2rem;
+        padding: 1rem;
+    }
+
+    .allbuttons {
+        gap: 10px;
+    }
+
+    #btn {
+        height: 52px;
+        font-size: 1.1rem;
+    }
+}
